@@ -1,0 +1,6 @@
+{
+  "name": "PR Ascent Workout Tracker",
+  "description": "A high-precision strength progression tracker that uses mathematical regression models to plan progressive overload weight and caloric targets to achieve powerlifting and strength personal records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
